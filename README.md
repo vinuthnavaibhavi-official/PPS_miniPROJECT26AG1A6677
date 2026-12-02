@@ -1,2 +1,2 @@
-# PPS_miniPROJECT26AG1A6677
+# MAZEMIND_C
 A random maze generation and solving game developed using C.
